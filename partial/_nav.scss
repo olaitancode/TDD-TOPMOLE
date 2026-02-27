@@ -1,0 +1,244 @@
+nav {
+    background: $color-2;
+    height: 80px;
+    box-shadow: 0 0 18px 0;
+    position: fixed;
+    width: 100%;
+    padding: 5px;
+    align-items: center;
+    z-index: 3;
+
+    .container {
+        margin: auto;
+        display: flex;
+        width: 90%;
+        justify-content: space-between;
+        // flex-wrap: wrap;
+        align-items: center;
+        height: 100%;
+        // position: relative;
+
+
+    }
+
+    .floto {
+        width: 20%;
+        justify-content: space-between;
+        align-items: center;
+        display: flex;
+        position: relative;
+        img {
+            width: 50%;
+        }
+    }
+
+    .alllulll {
+        width: 80%;
+        justify-content: space-between;
+
+        ul {
+            display: flex;
+            gap: 5rem;
+            align-items: center;
+
+            li {
+                // display: inline;
+                list-style: none;
+
+                a {
+                    color: $color-1;
+                    font-weight: bolder;
+                    font-size: 16px;
+
+                    &:hover {
+                        border: solid;
+                        border-top: none;
+                        border-left: none;
+                        border-right: none;
+                        border-color: $color-1;
+                        color: $color-5;
+                    }
+                }
+            }
+
+            .btn {
+                @include btn();
+            }
+        }
+
+    }
+
+    #open-nav-btn {
+        display: none;
+    }
+
+    #close-nav-btn {
+        display: none;
+    }
+}
+
+.dropdownn {
+    display: none;
+    position: absolute;
+    background: $color-2;
+    margin-left: 1ch;
+    margin-top: 1ch;
+    width: 20ch;
+    box-shadow: 5px 0px 15px 0px;
+
+    & a p {
+        color: $color-1;
+        line-height: 4ch;
+        text-align: center;
+
+        &:hover {
+            color: $color-5;
+        }
+    }
+
+    .dotline1 {
+        width: 17ch;
+        border: dotted;
+        border-right: none;
+        border-left: none;
+        border-width: 1px;
+        // border-top: none;
+        margin-left: 10px;
+    }
+}
+
+ul:hover .dropdownn {
+    display: block;
+}
+
+.registerdropdown {
+    display: none;
+    position: absolute;
+    background: $color-2;
+    margin-left: 6ch;
+    margin-top: 1ch;
+    width: 25ch;
+    box-shadow: 5px 0px 15px 0px;
+
+    & a p {
+        color: $color-1;
+        line-height: 4ch;
+        text-align: center;
+
+        &:hover {
+            color: $color-5;
+        }
+    }
+
+    .dotline2 {
+        width: 20ch;
+        border: dotted;
+        border-right: none;
+        border-left: none;
+        border-width: 1px;
+        // border-top: none;
+        margin-left: 25px;
+    }
+}
+
+ul:hover .registerdropdown {
+    display: block;
+}
+
+@media screen and(max-width:1024px) {
+    nav {
+        .container {
+            .floto{
+                width: 100%;
+                #open-nav-btn{
+                    display: block;
+                    position: fixed;
+                    right: 50px;
+                    top: 20px;
+                }
+                img{ 
+                    width: 10ch;
+                }
+            }
+           
+            .alllulll ul{
+                display: block;
+                position: fixed;
+                // right:430px;
+                right: 0;
+                z-index: 4;
+                top: 90px;
+                background: $color-1;
+                width: 150px;
+                height: 30ch;
+                li{
+                    text-align: center;
+                }
+                li a{
+                    color: $color-2;
+                    // margin-left: 5ch;
+                    line-height: 3.7ch;
+                    &:hover{
+                        color: $color-5;
+                    }
+                    &.btn{
+                        background: $color-5;
+                        text-align: center;
+                        width: 8ch;
+                        // height: 2ch;
+                        margin-top: -5px;
+                        &:hover{
+                            color: $color-1;
+                        }
+                    }
+                }
+              
+            }
+        }
+    }
+}
+
+@media screen and(max-width:414px){
+    nav{
+        width: 100%;
+        height: 13ch;
+        .container{
+            .floto img{
+                width: 10ch;
+            }
+            .alllulll ul{
+                display: block;
+                position: fixed;
+                right:0;
+                // left: 10%;
+                z-index: 4;
+                top: 26%;
+                background: $color-1;
+                // width: 25%;
+                height: 29ch;
+                li{
+                    text-align: center;
+                
+                }
+                li a{
+                    color: $color-2;
+                    // margin-left: 5ch;
+                    line-height: 3.7ch;
+                    &:hover{
+                        color: $color-5;
+                    }
+                   &.btn{
+                        background: $color-5;
+                        text-align: center;
+                        width: 7ch;
+                        height: 3ch;
+                        &:hover{
+                            color: $color-1;
+                        }
+                   }
+                }
+                
+            }
+        }
+    }
+}

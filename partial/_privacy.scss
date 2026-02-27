@@ -1,0 +1,27 @@
+body{
+    overflow-x: hidden;
+}
+.privatesec{
+    background: url(../worldtopmole4.jpg);
+    height: 40ch;
+    background-size: cover;
+    padding: 3px;
+}
+.privatesec h1{
+    margin-top: 8ch;
+    color: $color-2;
+    font-size: 40px;
+}
+.policydivv{
+    margin-top: 10ch;
+    width: 80%;
+    margin-left: 4ch;
+    line-height: 3ch;
+}
+.policydivv h1{
+    color: $color-1;
+    font-size: 20px;
+}
+ul{
+    list-style-type: decimal;
+}

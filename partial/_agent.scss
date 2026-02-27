@@ -1,0 +1,139 @@
+body{
+    overflow-x: hidden;
+}
+.agentsection{
+    background: url(../cooltravimg2.webp);
+    height: 50ch;
+    background-size: cover;
+    padding: 5px;
+    h1{
+        margin-top: 10ch;
+        font-size: 40px;
+        color: $color-1;
+        margin-left: 10ch;
+    }
+    div{
+        width: 30ch;
+        height: 1px;
+        background: $color-1;
+        margin-left: 27ch;
+        margin-top: 3ch;
+    }
+}
+.blueedivv{
+    background: $color-1;
+    height: 20ch;
+    margin-top: 10ch;
+}
+.form2{
+    height: 300ch;
+    padding: 7ch;
+    .lab2{
+        display: block;
+        margin-top: 2ch;
+    }
+    .lobos{
+        margin-top: 1ch;
+    }
+    .inplus{
+        width: 95%;
+        height: 7ch;
+        background: $color-6;
+        border: none;
+        outline: none;
+        border-radius: 1px;
+    }
+    h1{
+        color: $color-1;
+    }
+    .headingsss{
+        margin-left: 20ch;
+        h3{
+            background: $color-1;
+            width: 20ch;
+            // margin-left: 15ch;
+        }
+    }
+    h3{
+        color: $color-2;
+        margin-top: 4ch;
+        text-align: center;
+        
+    }
+    .flexdiivv{
+        display: flex;
+        margin-top: 2ch;
+        input{
+            width: 35ch;
+            height: 6ch;
+            border-radius: 1px;
+            background: $color-6;
+            border: none;
+            outline: none;
+        }
+        label{
+            margin-left: 2ch;
+        }
+        .webdiv{
+            margin-left: 5ch;
+            input{
+                height: 6ch;
+                border-radius: 1px;
+                background: $color-6;
+                border: none;
+                outline: none;
+                &::placeholder{
+                    margin-left: 2ch;
+                }
+            }
+        }
+    }
+    .datee{
+        margin-top: 2ch;
+        display: flex;
+    }
+
+}
+
+@media screen and(max-width:414px){
+    .agentsection{
+        width: 100%;
+        h1{
+            color: $color-2;
+            width: 80%;
+            margin-left: 10px;
+            margin-top: 12ch;
+        }
+        div{
+            width: 65%;
+            margin-left: 40px;
+            background: $color-2;
+        }
+    }
+    .blueedivv{
+        width: 100%;
+    }
+    .form2{
+        padding: 2px;
+        .headingsss{
+            margin-left: 4ch;
+        }
+        .datee{
+            width: 100%;
+
+        }
+        .flexdiivv{
+            flex-direction: column;
+            width: 75%;
+            label{
+                margin-left: 1px;
+            }
+            input{
+                border-radius: 1px;
+            }
+            .webdiv{
+                margin-left: 1px;
+            }
+        }
+    }
+}

@@ -1,0 +1,459 @@
+
+#rel{
+    opacity: 80%;
+    background: $color-1;
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 5px;
+    margin-top: 5ch;
+    // height: 50vh;
+    .lineed{
+        width:90%;
+        height: 1px;
+        background: $color-2;
+        margin-top: 3ch;
+        margin-left: 6ch;
+    }
+    .cont{
+        width: 95%;
+        // background: $color-2;
+        margin: auto;
+        justify-content: space-between;
+        align-items: center;
+        // height: 90%;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        div:first-child{
+            // background: $color-2;
+            width:20%;
+            height: 20%;
+            div:first-child{
+                width: 60%;
+                background: $color-2;
+                margin-top: -0.002px;
+                img{
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+            
+        }
+        div:first-child>div{
+            position: relative;
+            width: 100%;
+            margin-left: 3ch;
+            p{
+                line-height: 3ch;
+            }
+        }
+        div:nth-child(2){
+            line-height: 3ch;
+            h3{
+                color: $color-5;
+                font-size: 25px;
+            }
+            p{
+                color: $color-2;
+            }
+        }
+        div:nth-child(3){
+            h3{
+                color: $color-5;
+                font-size: 25px;
+            }
+            ul li a{
+                color: $color-2;
+                margin-left: 6ch;
+                line-height: 3ch;
+                &:hover{
+                    color: $color-5;
+                }
+            }
+            
+        }
+        div:nth-child(4){
+            line-height: 3ch;
+            h3{
+                color: $color-5;
+                font-size: 25px;
+            }
+            p{
+                color: $color-2;
+            }
+            a{
+                color: $color-2;
+                &:hover{
+                    color: $color-5;
+                }
+            }
+           
+        }
+        div:last-child{
+            width: 15%;
+            a{
+                color: $color-2;
+                display: block;
+                line-height: 3ch;
+                font-size: 30px;
+                margin-left: 3ch;
+                &:hover{
+                    margin-top: -1ch;
+                    color: $color-5;
+                }
+            }
+        }
+       
+        div{
+            width: 20%;
+            // background: $color-5;
+            height: 20ch;
+            position: relative;
+            margin: auto;
+            margin-top: 5ch;
+            // margin-right: 10px;
+        }
+        
+    }
+    .privacyy{
+        // margin-top: 5ch;
+        margin-left: 100ch;
+        a{
+            color: $color-5;
+            &:hover{
+                color: $color-2;
+            }
+        }
+       
+
+        
+    }
+    .linee2{
+        background: $color-2;
+        height: 1px;
+        width: 90%;
+        margin-left: 6ch;
+        margin-top: 2ch;
+    }
+    .allright{
+        background: $color-5;
+        width: 50%;
+        height: 2ch;
+        text-align: center;
+        // margin: auto;
+        margin-left: 33.3ch;
+        margin-top: 3ch;
+        p{
+            color: $color-1;
+            
+        }
+    }
+    .lastp{
+        // margin-left: 44ch;
+    //    margin-top: 1ch;
+            text-align: center;
+            color: $color-2;
+            a{
+                color: $color-5;
+                text-decoration: underline;
+            }
+            
+    }
+}
+@media screen and (max-width:768px){
+    footer{
+        // width: 100%;
+        height: 70ch;
+        .footdivv{
+            flex-direction: column;
+            .fotdiv1{
+                margin-left: 10px;
+            }
+        }
+        .heady{
+            margin-left: 22ch;
+            margin-top: -10ch;
+        }
+        .quicklinks{
+            margin-left: 52ch;
+            margin-top: -8ch;
+        }
+        .contfaqs{
+            margin-left: 31ch;
+            margin-top: -8ch;
+        }
+        .meaning{
+            margin-top: -15ch;
+            width: 30%;
+            z-index: 3;
+            margin-left: -38px;
+            p{
+                width: 90%;
+            }
+        }
+        .iconsss .icn{
+            // display: flex;
+            margin-left: 30ch;
+            margin-top: -6px;
+            
+        }
+        .linee{
+            margin-left: 20px;
+        }
+        .privacy{
+            margin-left: 8ch;
+            margin-top: 7ch;
+        }
+        .linee2{
+            margin-top: 10ch;
+            margin-left: 15px;
+        }
+        .allright{
+            width: 80%;
+            margin-left: 70px;
+        }
+    }
+}
+
+@media screen and(max-width:414px){
+    footer{
+        width: 100%;
+        height: 140ch;
+        .linee{
+            width: 83%;
+            margin-top: 50px;
+            margin-left: 33px;
+        }
+        .linee2{
+            width: 83%;
+            margin-top: 40px;
+            margin-left: 33px;
+        }
+        .fotdiv1{
+            margin-left: 120px;
+        }
+        .heady{
+            margin-top: 7ch;
+            margin-left: 100px;
+        }
+        .quicklinks{
+            margin-left: 100px;
+            margin-top: 5ch;
+        }
+        .contfaqs{
+            margin-top: 5ch;
+            margin-left: 100px;
+        }
+        .meaning{
+            margin-top: 1ch;
+            margin-left: 40px;
+            width: 50%;
+            p{
+                width: 90%;
+            }
+        }
+        .privacy{
+            margin-left: 100px;
+            // margin-top: -3ch;
+        }
+        .allright{
+            width: 80%;
+            margin-left: 35px;
+            height: 2ch;
+            p{
+                font-size: 11px;
+            }
+        }
+        .lastp{
+            font-size: 10px;
+        }
+        .iconsss .icn{
+            margin-left: 10px;
+        }
+    }
+}
+
+
+
+
+
+@media screen and(max-width:1200px){
+    #rel{
+        .cont{
+            div:first-child>div{
+                margin-top: 3ch;
+                
+            }
+            div:nth-child(4){
+                margin-top: -1ch;
+            }
+            div{
+                width: 30%;
+                // margin: auto;
+            }
+            div:last-child{
+                margin-top: -1ch;
+            }
+        }
+      
+    }
+}
+
+
+@media screen and(max-width:900px){
+    #rel{
+        .cont{
+            div:nth-child(2){
+                margin-left: 30ch;
+            }
+            div:nth-child(3){
+                margin-left: 10ch;
+            }
+            div:nth-child(3){
+                margin-left: 10px;
+            }
+            div:last-child{
+                display: flex;
+            }
+            div{
+                width: 50%;
+            }
+        }
+        .linee2{
+            margin-top: -5ch;
+        }
+    }
+}
+@media screen and(max-width:800px){
+    #rel{
+        .cont{
+            div{
+                width: 30%;
+            }
+            div:first-child{
+                width: 30%;
+                margin-left: 10px;
+                margin-top: 7ch;
+            }
+            div:first-child>div{
+                width: 100%;
+            }
+            div:nth-child(2){
+                margin-top: 7ch;
+                margin-left: 20ch;
+                // margin-top: -1ch;
+            }
+            div:nth-child(3){
+                margin-left: 40px;
+                margin-top: -1ch;
+            }
+            div:nth-child(4){
+                margin-left: 22ch;
+                margin-top:4ch;
+            }
+            div:last-child{
+                margin-left: 15ch;
+            }
+        }
+        .allright{
+            width: 70%;
+            margin-left:13ch;
+        }
+
+        
+    }
+}
+
+@media screen and(max-width:700px){
+    #rel{
+        .cont{
+            div:first-child{
+                width: 50%;
+            }
+            div:first-child>div{
+                width: 100%;
+            }
+
+            div:nth-child(2){
+                margin-left: 22ch;
+                margin-top: -1ch;
+            }
+            div:nth-child(3){
+                margin-left: 22ch;
+                margin-top: -2ch;
+            }
+            div:nth-child(4){
+                margin-left: 22ch;
+                margin-top:5ch;
+            }
+           div:last-child{
+                margin-left: 17ch;
+           }
+            div{
+                width: 70%;
+            }
+           
+        }
+        .allright{
+            width: 70%;
+            margin-left: 14ch;
+            p{
+                font-size: 15px;
+            }
+        }
+           
+           
+    }
+}
+
+@media screen and(max-width:414px){
+    #rel{
+        .cont{
+            div:first-child{
+                width: 70%;
+                margin-left:6ch;
+            }
+            div:first-child>div{
+                width: 80%;
+            }
+            div:nth-child(2){
+                margin-top: 3ch;
+                margin-left: 7ch;
+            }
+            div:nth-child(3){
+                margin-left: 7ch;
+            }
+            div:nth-child(4){
+                margin-left: 7ch;
+            }
+            div:nth-child(5){
+                margin-left: 2ch;
+                margin-top: 1ch;
+            }
+
+            
+        }
+        .privacyy{
+            margin-left: 14ch;
+            margin-top: -9ch;
+        }
+        .linee2{
+            width: 80%;
+            margin-left: 4ch;
+            margin-top: 5ch;
+        }
+        .lineed{
+            width: 80%;
+            margin-left: 4ch;
+        }
+        .allright{
+            width: 90%;
+            margin-left: 20px;
+            p{
+                font-size: 12px;
+                font-weight: bold;
+            }
+        }
+    }
+}

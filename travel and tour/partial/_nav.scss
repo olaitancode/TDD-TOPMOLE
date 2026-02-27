@@ -1,0 +1,61 @@
+
+nav{
+    background: white;
+    display: flex;
+    position: fixed;
+    box-shadow: 0 0 18px 0;
+    width: 100%;
+    height: 10ch;
+    align-items: center;
+    z-index: 10;
+}
+.log img{
+    width: 15ch;
+    height: 6ch;
+    margin-left: 2ch;
+}
+ ul li {
+    font-weight: bold;
+    gap: 5ch;
+    list-style-type: none;
+    display: inline;
+    margin-left: 7ch;
+}
+li a{
+    text-decoration: none;
+    color: #29327A;
+&:hover{
+    border: solid;
+    border-left: none;
+    border-right: none;
+    border-color: $mycolor2;
+    color: $mycolor1;
+}
+}
+.tel{
+    color: $mycolor2;
+    margin-left: 5ch;
+    font-weight: bold;
+}
+button{
+    border-radius: 3ch;
+    width: 20ch;
+    height: 5ch;
+    border: none;
+    margin-left: 12ch;
+    &:hover{
+    background: linear-gradient(to right, $mycolor1,$mycolor2,$mycolor1);
+    color: white;
+    }
+}
+a button{
+    font-weight: bold;
+    font-size: 15px;
+    color: $mycolor2;
+}
+#open-nav-btn{
+    display: none;
+}
+#close-nav-btn{
+    display: none;
+}

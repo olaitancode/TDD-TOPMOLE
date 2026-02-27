@@ -1,0 +1,582 @@
+body{
+    overflow-x: hidden;
+}
+.services{
+    background: url(../traveling2.jpg);
+    background-size: cover;
+    height: 60ch;
+    padding: 1px;
+}
+.services h1{
+    color: $color-1;
+    font-size: 50px;
+    margin-top: 6ch;
+    margin-left: 40px;
+    text-align: center;
+}
+.ppapap{
+    width: 47%;
+    // margin-left: 70ch;
+    background:$color-1;
+    margin-left: 33ch;
+    padding: 20px;
+    border: double;
+    border-color: $color-2;
+    height: 10ch;
+    margin-top: 5px;
+}
+.ppapap p{
+    color: $color-2;
+    // margin-left: 40px;
+    text-align: center;
+    // font-weight: bold;
+    width: 95%;
+}
+.flyers{
+    display: flex;
+    width: 100%;
+    margin-left: 20ch;
+    margin-top: 10ch;
+    div img{
+        width: 90%;
+        // height: 30ch;
+    }
+    .china img{
+        width: 60%;
+        margin-top: 5ch;
+        // margin-left: -10ch;
+    }
+    .lastyyy img{
+        margin-left: -18ch;
+        width: 70%;
+        margin-top: 1ch;
+    }
+}
+.wrapdivv{
+    display: flex;
+    // margin-top: -13ch;
+}
+.worlddivv{
+    display: flex;
+    background: $color-2;
+    width: 40%;
+    margin-left: 14ch;
+}
+.worlddivv img{
+    width: 5ch;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.worlddivv p{
+    color: $color-1;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 1px;
+    width: 80%;
+}
+.circle{
+    width: 5ch;
+    height: 5ch;
+    background: $color-1;
+    border-bottom-left-radius: 50%;
+    border-top-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    border-top-right-radius: 50%;
+    z-index: 1;
+    margin-top: 1ch;
+    margin-left: -2ch;
+    #iidii{
+        color: $color-2;
+        margin-top: 5px;
+        margin-left: 12px;
+        font-size: 28px;
+        line-height: 1px;
+    }
+}
+.circle i{
+    color: $color-2;
+    // margin-top: -6ch;
+    margin-left: 13px;
+    font-size: 25px;
+    line-height: 1px;
+}
+.circle .bott{
+    margin-top: 30px;
+}
+.textdivv{
+    background: $color-2;
+    width: 50ch;
+    height: 7ch;
+    margin-left: -1ch;
+    display: flex;
+    img{
+        width: 80px;
+        margin-left: 40px;
+    }
+    p{
+        margin-top: 20px;
+        color: $color-1;
+        font-weight: bold;
+        font-size: 20px;
+        margin-left: 20px;
+    }
+}
+.homeserv{
+    display: flex;
+    // margin-left: 25ch;
+    margin-top: 10px;
+    // background: $color-5;
+    width: 25%;
+    height: 2ch;
+    padding: 5px;
+    a{
+        color: $color-5;
+        // font-weight: bold;
+        margin-left: 10px;
+        &:hover{
+            color: $color-2;
+        }
+    }
+    i{
+        color: $color-2;
+        font-weight: bold;
+    }
+    p{
+        color: $color-2;
+        // font-weight: bold;
+
+        // margin-top: -2ch;
+    }
+}
+.workdivv{
+    background: $color-6;
+    width: 30ch;
+    height: 6ch;
+    margin-top: 60px;
+    margin-left: 10ch;
+    padding: 2px;
+    h1{
+        margin-top: 10px;
+        margin-left: 25px;
+    }
+}
+.workservice{
+    display: flex;
+    margin-left: 12ch;
+    margin-top: 10ch;
+    div{
+        margin-left: 40px;
+       
+    }
+    img{
+        width: 35ch;
+        transform: scale(0.9);
+        transition: all 1s;
+        &:hover{
+            transform: scale(1);
+            box-shadow: 0px 0px 15px 0px;
+        }
+    }
+    h1{
+        color: $color-1;
+        font-size: 20px;
+        text-align: center;
+        &:hover{
+            color: $color-5;
+        }
+    } 
+}
+.incredible{
+    width: 60%;
+    margin-left: 30ch;
+    margin-top: 10ch;
+    h1{
+        text-align: center;
+        color: $color-1;
+    }
+    p{
+        text-align: center;
+    }
+}
+.ship{
+    text-align: center;
+    margin-top: 7ch;
+    color: $color-1;
+}
+.countries{
+    display: flex;
+    margin-left: 18ch;
+    text-align: center;
+    margin-top: 5ch;
+    h4{
+        color: $color-1;
+    }
+    div{
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+    .canada{
+        margin-left: 5ch;
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+    .serbia{
+        margin-left: 5ch;
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+}
+.countries2{
+    display: flex;
+    margin-left: 23ch;
+    text-align: center;
+    h4{
+        color: $color-1;
+    }
+    div{
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+    .romania{
+        margin-left: 5ch;
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+    .lithuania{
+        margin-left: 5ch;
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+}
+.countries3{
+    display: flex;
+    margin-left: 18ch;
+    text-align: center;
+    z-index: 1;
+    h4{
+        // margin-top: -3ch;
+        color: $color-1;
+
+    }
+    div{
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+    .bulgeria{
+        margin-left: 5ch;
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+    .poland{
+        margin-left: 5ch;
+        img{
+            transform: scale(0.9);
+            transition: all 1s;
+            &:hover{
+                transform: scale(1);
+            }
+        }
+    }
+}
+
+@media screen and(max-width:768px){
+    .services{
+        width: 100%;
+        h1{
+            color: $color-1;
+            margin-top: 7ch;
+        }
+        .wrapdivv{
+            width: 100%;
+            .worlddivv{
+                width: 80%;
+                margin-left: 10px;
+                img{
+                    margin-left: 10px;
+                }
+                p{
+                    font-size: 15px;
+                    width: 90%;
+                    margin-top: 1ch;
+                }
+            }
+            .circle{
+                width: 10%;
+            }
+        }
+        .textdivv{
+            // margin-left: 10px;
+            p{
+                font-size: 15px;
+            }
+        }
+    }
+    .ppapap{
+        margin-left: 25ch;
+    }
+    .workservice{
+        width: 100%;
+        flex-direction: column;
+        div{
+            img{
+                margin-top: 5ch;
+            }
+            h1{
+                margin-top: 1ch;
+                margin-left: -40ch;
+            }
+        }
+       
+    }
+    .flyers{
+        margin-left: 10ch;
+    }
+    .incredible{
+        width: 100%;
+        margin-left: 20px;
+        h1{
+            width: 90%;
+        }
+        p{
+            width: 90%;
+        }
+    }
+    .countries{
+        width: 100%;
+        margin-left: 10px;
+        div{
+            width: 40%;
+            img{
+                width: 70%;
+            }
+         
+        }
+      
+    }
+    .countries2{
+        margin-left: 10px;
+        div{
+            width: 40%;
+            img{
+                width: 70%;
+            }
+        }
+    }
+    .countries3{
+        margin-left: 10px;
+        margin-top: 2ch;
+        div{
+            width: 40%;
+            img{
+                width: 70%;
+            }
+        }
+    }
+}
+
+
+@media screen and(max-width:414px){
+   .services{
+        width: 100%;
+        h1{
+        font-size: 25px;
+        margin-top: 20ch;
+        margin-left: 10px;
+        color: $color-2;
+        background: $color-1;
+        width: 40%;
+        margin-left: 7ch;
+        }
+        .wrapdivv{
+            width: 100%;
+            flex-direction: column;
+            .worlddivv{
+                width: 100%;
+                // margin-top: 5ch;
+            }
+            .textdivv{
+                margin-top: 3ch;
+            }
+            .circle{
+                // margin-left: 20ch;
+                // margin-top: -5px;
+                // i{
+                //     margin-left: -1px;
+                // }
+                display: none;
+            }
+        }
+        .ppapap{
+            margin-left: 20px;
+            width: 80%;
+            p{
+                width: 100%;
+                font-size: 14px;
+            }
+            .homeserv{
+            margin-left: 8ch;
+            margin-top: 1px;
+            }
+        }
+    }
+    .workdivv{
+        margin-top: 10ch;
+        margin-left: 5ch;
+    }
+    .workservice{
+        width: 100%;
+        margin-left: 4ch;
+        div{
+            position: relative;
+            width: 100%;
+            margin-left: 1px;
+            img{
+                width: 70%;
+                margin-left: 10px; 
+               
+            }
+            h1{
+                margin-left:-2ch;
+                width: 90%;
+            }
+        }
+       
+    }
+    .flyers{
+        width: 100%;
+        // margin-left: 7ch;
+        flex-direction: column;
+        div{
+            width: 100%;
+            margin-left: 2ch;
+            img{
+                width: 50%;
+            }
+        }
+        .china{
+            width: 60%;
+            margin-left: 2ch;
+            img{
+                width: 100%;
+            }
+        }
+        .lastyyy{
+            width: 100%;
+            margin-left: 15ch;
+            img{
+                width: 70%;
+            }
+        }
+    }
+    .countries{
+        flex-direction: column;
+        div{
+            width: 100%;
+            img{
+                width: 70%;
+            }
+        }
+        .canada{
+            width: 100%;
+            margin-left: 1px;
+            img{
+                width: 70%;
+            }
+        }
+        .serbia{
+            width: 100%;
+            margin-left: 1px;
+            img{
+                width: 70%;
+            }
+        }
+    }
+    .countries2{
+        flex-direction: column;
+        div{
+          width: 100%;  
+          margin-left: 1px;
+          img{
+            width: 70%;
+          }
+        }
+        .romania{
+            width: 100%;  
+          margin-left: 1px;
+          img{
+            width: 70%;
+          }
+        }
+        .lithuania{
+            width: 100%;  
+            margin-left: 1px;
+            img{
+              width: 70%;
+            }
+        }
+    }
+    .countries3{
+        flex-direction: column;
+        div{
+            width: 100%;
+            margin-left: 1px;
+            img{
+                width: 70%;
+            }
+        }
+        .bulgeria{
+            width: 100%;
+            margin-left: 1px;
+            img{
+                width: 70%;
+            }
+        }
+        .poland{
+            width: 100%;
+            margin-left: 1px;
+            img{
+                width: 70%;
+            }
+        }
+    }
+}

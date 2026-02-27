@@ -1,0 +1,213 @@
+body{
+    overflow-x: hidden;
+}
+.sec1formm{
+    background: url(../newturkey.jpg);
+    background-size: cover;
+    padding: 10px;
+    height: 60ch;
+    // width: 100%;
+}
+.truth{
+    width: 100%;
+    margin-top: 5ch;
+    // padding: 10px;
+    h1{
+        color: $color-1;
+        // margin-left: 2ch;
+        text-align: center;
+    }
+    p{
+        margin-left: 27ch;
+        text-align: center;
+        width: 60%;
+    }
+}
+.wecan{
+    background: $color-1;
+    width: 60%;
+    margin-left: 55ch;
+    height: 18ch;
+    margin-top: 25ch;
+    h1{
+        font-size: 50px;
+        color: $color-2;
+        width: 90%;
+        // text-align: center;
+        margin-left: 3ch;
+    }
+    p{
+        color: $color-2;
+        margin-left: 15ch;
+        width: 70%;
+        text-align: center;
+    }
+}
+.getstarted{
+    background: $color-5;
+    width: 15ch;
+    height: 5ch;
+    border: none;
+    border-radius: 2ch;
+    margin-left: 68ch;
+    margin-top: 2ch;
+    cursor: pointer;
+}
+a .getstarted{
+    color: $color-1;
+    font-size: 20px;
+    font-weight: bolder;
+}
+#form3{
+    display: flex;
+    margin-top: 10ch;
+    margin-left: 5ch;
+    width: 100%;
+    // margin-left: 3ch;
+    div{
+        width: 30%;
+    }
+    h1{
+        font-size: 20px;
+        color: $color-1;
+        text-align: center;
+        margin-left: 8ch;
+    }
+    p{
+        text-align: center;
+    }
+    img{
+        width: 30ch;
+        margin-left: 10ch;
+    }
+    button{
+        display: block;
+        background: $color-5;
+        color: $color-1;
+        cursor: pointer;
+        width: 15ch;
+        height: 5ch;
+        border: none;
+        border-radius: 2ch;
+        margin-left: 21ch;
+        margin-top: 2ch;
+        &:hover{
+            background: $color-1;
+            color: $color-2;
+        }
+    }
+    a button{
+        font-weight: bolder;
+        // font-size: 10px;
+    }
+}
+
+
+@media screen and(max-width:768px) {
+    .sec1formm{
+        width: 100%;
+        .wecan{
+            width: 70%;
+            margin-left: 60px;
+            margin-top: 35ch;
+            h1{
+                font-size: 35px;
+            }
+            p{
+                font-size: 16px;
+                margin-left: 35px;
+                width: 90%;
+                margin-top: 2ch;
+
+            }
+        }
+        .getstarted{
+            margin-left: 20ch;
+            margin-top: 5px;
+        }
+    }
+    .truth{
+        width: 100%;
+        h1{
+            font-size: 22px;
+            
+        }
+        p{
+            margin-left: 10ch;
+            width: 75%;
+            margin-top: 2ch;
+        }
+    }
+    #form3{
+        width: 100%;
+        flex-direction: column;
+        margin:auto;
+        margin-top: 5ch;
+        div{
+            margin-left: 12ch;
+            button{
+                margin-left: 20ch;
+            }
+        }
+        h1{
+            width: 90%;
+            margin-left: 10ch;
+        }
+        .agone{
+            margin-top: 6ch;
+        }
+        .clone{
+            margin-top: 6ch;
+        }
+    }
+    
+}
+
+
+@media screen and(max-width:414px){
+    .sec1formm{
+        width: 100%;
+        height: 68ch;
+        .wecan{
+            width: 100%;
+            margin-left: 1px;
+            margin-top: 42ch;
+            padding: 1px;
+            h1{
+                width: 95%;
+                font-size: 27px;
+                margin-top: 2ch;
+            }
+            p{
+                width: 95%;
+                font-size: 15px;
+                margin-left: 5px;
+            }
+        }
+        .getstarted{
+            margin-left: 10ch;
+        }
+       
+    }
+    .truth{
+        width: 100%;
+        p{
+            width: 90%;
+            margin-left: 10px;
+            font-size: 17px;
+        }
+    }
+    #form3{
+        width: 100%;
+        div{
+            width: 100%;
+            margin-left: 10px;
+            h1{
+                width: 90%;
+                margin-left: 25px;
+            }
+        }
+    }
+}
+
+

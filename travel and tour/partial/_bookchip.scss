@@ -1,0 +1,86 @@
+nav{
+    background: white;
+    display: flex;
+    position: fixed;
+    box-shadow: 0 0 18px 0;
+    width: 100%;
+    height: 10ch;
+    align-items: center;
+}
+.cheap{
+    background: url(../);
+    width: 98%;
+    height: 70ch;
+    background-size: cover;
+    padding: 10px;
+}
+.ket h1{
+    margin-top: 3ch;
+    font-size: 5ch;
+    color: $mycolor2;
+    margin-left: 2ch;
+    // text-align: center;
+}
+.cal{
+    width: 50ch;
+    height: 30ch;
+    background-color: $mycolor2;
+    border-radius: 2ch;
+    margin-left: 50ch;
+    margin-top: 5ch;
+    padding-top: 6ch;
+}
+.fli{
+    margin-left: 5ch;
+    color: #ffffff;
+    font-size: 2ch;
+}
+.fli button{
+    margin-top: 5ch;
+    margin-left: -2ch;
+}
+.opp{
+    width: 90%;
+    height: 30ch;
+    background-color: white;
+    color: black;
+    padding: 6ch;
+}
+.exc{
+    color: black;
+    font-size: 2ch;
+    margin-top: 5ch ;
+}
+.kag{
+    display: flex;
+}
+.ins img{
+    width: 35ch;
+    height: 20ch;
+    margin-left: 5ch;
+    margin-top: 10ch;
+}
+.dea{
+    background: $mycolor2;
+    margin-top: 6ch;
+    height: 50ch;
+}
+.pex{
+    background: url(../Explore-France-and-Italy.jpg);
+    width: 40ch;
+    height: 40ch;
+}
+.odu{
+    background: url(../pexels-photo.jpeg);
+    width: 40ch;
+    height: 40ch;
+}
+.bul{
+    background: url(../Lagosss.jpg);
+    width: 45ch;
+    height: 40ch;
+}
+.yyy{
+    display: flex;
+    gap: 2ch;
+}

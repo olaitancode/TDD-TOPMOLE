@@ -1,0 +1,191 @@
+body{
+    overflow-x: hidden;
+}
+.client{
+    background: url(../england2.jpg);
+    height: 50ch;
+    background-size: cover;
+    padding: 10px;
+    h1{
+        color: $color-2;
+        font-size: 40px;
+        margin-top: 10ch;
+        margin-left: 7ch;
+    }
+    div{
+        width:38ch;
+        height: 1px;
+        background: $color-2;
+        margin-left: 24ch;
+        margin-top: 3ch;
+    }
+}
+form{
+    h1{
+        color: $color-1;
+    }
+    ol{
+        display: flex;
+        input{
+            width: 35ch;
+            height: 5ch;
+            border-radius: 1px;
+            background: $color-6;
+            // border: none;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            outline-color: $color-5;
+            margin-top: 2ch;
+            box-shadow: 2px 2px $color-1;
+        }
+        .olldivv{
+            margin-left: 5ch;
+        }
+    }
+    .lab2{
+        display: block;
+        margin-top: 2ch;
+    }
+    .inplus{
+        width: 90%;
+        height: 7ch;
+        background: $color-6;
+        border-radius: 1px;
+        border: none;
+        outline-color: $color-5;
+        box-shadow: 2px 2px $color-1;
+    }
+    .flexdiivv{
+        display: flex;
+        margin-top: 2ch;
+        input{
+            width: 35ch;
+            height: 6ch;
+            border-radius: 1px;
+            background: $color-6;
+            border: none;
+            outline-color: $color-1;
+            box-shadow: 2px 2px $color-1;
+        }
+        .webdiv{
+            margin-left: 2ch;
+            input{
+                height: 5ch;
+                &::placeholder{
+                    color: $color-1;
+                    font-weight: bold;
+                }
+            }
+        }
+    }
+    .idude{
+        margin-left: 24ch;
+        width: 18ch;
+        margin-top: 10ch;
+    }
+    .idude h3{
+        background: $color-1;
+        color: $color-2;
+        margin-top: 3ch;
+        text-align: center;
+
+    }
+    .datee{
+        margin-top: 2ch;
+        display: flex;
+        gap: 5rem;
+    }
+    .datee2{
+        display: flex;
+        gap: 3rem;
+       label{
+        margin-top: 2ch;
+       }
+        div{
+            margin-top: 2ch;
+        }
+        
+    }
+    .anytravel{
+        margin-top: 2ch;
+    }
+    .listof{
+        margin-top: 3ch;
+    }
+    
+    a button{
+        color: $color-2;
+        background: $color-5;
+        height: 4ch;
+        width: 12ch;
+        display: block;
+        border: none;
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 2ch;
+        margin-left: 17ch;
+        cursor: pointer;
+        &:hover{
+            background: $color-1;
+            color: $color-2;
+            cursor: pointer;
+        }
+    }
+}
+
+@media screen and(max-width:414px){
+    .client{
+        width: 100%;
+        h1{
+            margin-left: 10px;
+            font-size: 30px;
+            margin-top: 15ch;
+        }
+        div{
+            width: 70%;
+            margin-left: 40px;
+            
+        }
+    }
+    form{
+        // height: 250ch;
+        padding: 2px;
+        .idude{
+            margin-left: 8ch;
+        }
+        .inplus{
+            height: 5ch;
+            border-radius: 1px;
+            box-shadow: 2px 2px $color-1;
+        }
+        .dataaa{
+            margin-top: 1ch;
+        }
+        .flexdiivv{
+            width: 100%;
+            flex-direction: column;
+            div{
+                input{
+
+                    height: 5ch;
+                }
+            }
+            .webdiv{
+                margin-top: 4ch;
+                margin-left: 1px;
+                
+            }
+        }
+        .anytravel{
+            width: 83%;
+        }
+        ol{
+            flex-direction: column;
+            .olldivv{
+                margin-left: 1px;
+            }
+        }
+       
+    }
+}

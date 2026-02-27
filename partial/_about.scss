@@ -1,0 +1,367 @@
+body{
+    overflow-x: hidden;
+}
+.section4{
+    background: url(../traveling3.jpg);
+    height: 70ch;
+    background-size: cover;
+    // margin-top: 70px;
+    padding: 3px;
+}
+.topabout{
+    background: $color-1;
+    width: 80%;
+    margin-left: 16ch;
+}
+.section4 h1{
+    margin-top: 8ch;
+    font-size: 50px;
+    color: $color-2;
+    // text-align: center;
+    width: 90%;
+    margin-left: 5ch;
+}
+
+.djfeat{
+    display: flex;
+    margin-left: 33ch;
+    gap: 3rem;
+    background: $color-2;
+    width: 55%;
+    height: 4ch;
+    align-items: center;
+    margin-top:5px;
+    div p{
+        color: $color-1;
+        font-size: 20px;
+        margin-top: -5px;
+        margin-left: -2px;
+    }
+}
+.fly{
+    // border: dotted;
+    border-top: none;
+    border-bottom: none;
+    margin-left: 40px;
+    // border-width: 2px;
+
+}
+.wewill{
+    width: 48%;
+    // background: $color-6;
+    // opacity: 50%;
+    margin-left: 40ch;
+    p{
+        color: $color-2;
+        width: 100%;
+        text-align: center;
+        // margin-top: 20px;
+        font-size: 25px;
+        // margin-left: 18ch;
+    }
+}
+
+.topduty{
+    display: flex;
+    margin-top: 15ch;
+    width: 100%;
+}
+.towel{
+    margin-left: 40px;
+    width: 50%;
+}
+.towel h1{
+    color: $color-1;
+    font-size: 30px;
+    width: 100%;
+}
+.towel p{
+    line-height: 35px;
+    width: 100%;
+}
+.topduty div{
+    width: 50%;
+}
+.topduty div img{
+    width: 90%;
+    margin-left: 5ch;
+    margin-top: 5ch;
+}
+.section5{
+    background: url(../traveling10.jpg);
+    height: 50ch;
+    margin-top: 20ch;
+    background-size: cover;
+    padding:2px;
+    div{
+        background: $color-2;
+        width: 25ch;
+        height: 30ch;
+        border-radius: 2ch;
+        opacity: 50%;
+        margin-top: 13ch;
+        margin-left: 5ch;
+        padding: 10px;
+        p{
+            line-height: 3ch;
+            margin-top: 1ch;
+        }
+        img{
+            width: 50px;
+            margin-top: -20px;
+            margin-left: 10ch;
+        }
+    }
+}
+.talltop{
+    background: $color-2;
+    width: 80%;
+    height: 30ch;
+    box-shadow: 0px 1px 15px 0px;
+    display: flex;
+    margin-left: 10ch;
+    margin-top: 10ch;
+    padding: 5ch;
+}
+.talltop div{
+    width: 50%;
+}
+.talltop h1{
+    color: $color-1;
+}
+.talltop p{
+    line-height: 4ch;
+}
+.talltop div img{
+    width: 55ch;
+    // margin-left: 3ch;
+    // margin-top: 3ch;
+}
+.radiusdivv{
+    width: 35ch;
+    height: 40ch;
+    background: linear-gradient(to right, $color-2,$color-5,$color-1);
+    border-top-left-radius: 100%;
+    border-left: 50%;
+    margin-left: 70%;
+    margin-top: -40ch;
+}
+
+
+@media screen and(max-width:768px){
+    .section4{
+        width: 100%;
+        height: 45ch;
+        .topabout{
+            margin-left: 60px;
+            width: 70%;
+            // margin-top: 80px;
+            h1{
+                font-size: 30px;
+                margin-left: 30px;
+                width: 100%;
+                
+            }
+        }
+        .djfeat{
+            margin-left: 60px;
+            width: 70%;
+            height: 3ch;
+            gap: 1.5rem;
+
+            div p{
+                font-size: 15px;
+                // margin-left: 10px;
+                background: none;
+            }
+        }
+        p{
+            font-size: 20px;
+            margin-left: -10ch;
+            color: $color-2;
+            font-weight: bold;
+            // background: $color-1;
+
+        }
+    }
+    .topduty{
+        width: 100%;
+        flex-direction: column;
+        // margin-top: 0px;
+        .towel{
+            width: 100%;
+            h1{
+                font-size: 25px;
+                margin-left: -15px;
+                // width: 100%;
+            }
+            p{
+                font-size: 20px;
+                line-height: 3ch;
+                margin-left: -15px;
+                width: 90%;
+            }
+        }
+        div{
+            width: 100%;
+        }
+    }
+    .section5{
+        width: 100%;
+        height: 45ch;
+        div{
+            width: 28%;
+            height: 28ch;
+            margin-left: 50px;
+            border-radius: 1ch;
+            p{
+                font-size: 16px;
+                width: 95%;
+                margin-left: 2px;
+                line-height: 3ch;
+            }
+        }
+    }
+    .talltop{
+        // width: 100%;
+        margin-left: -1px;
+        height: 35ch;
+        flex-direction: column;
+
+        .peaknic{
+            width: 80%;
+            // margin-left: -5px;
+            h1{
+                font-size: 25px;
+            }
+            p{
+                font-size: 15px;
+                line-height: 3ch;
+                width: 90%;
+            }
+        }
+        div{
+            width: 80%;
+            // margin-top: 20px;
+            img{
+                width: 60%;
+            }
+        }
+    }
+    .radiusdivv{
+        width: 23ch;
+        // height: 46ch;
+        margin-left: 56ch;
+    }
+   
+}
+
+@media screen and(max-width:414px){
+    .section4{
+        width: 100%;
+        .topabout{
+            width: 70%;
+            margin-top: 20ch;
+            margin-left: 1px;
+            height: 5ch;
+            // align-items: center;
+            h1{
+                font-size: 17px;
+                width: 90%;
+                text-align: center;
+                margin-left: 10px;
+            }
+        }
+        .djfeat{
+            width: 80%;
+            margin-left: 1px;
+            div{
+                width: 100%;
+                position: relative;
+                p{
+                    font-size: 15px;
+                    width: 100%;
+                    // margin-left: -30px;
+                    // text-align: center;
+                    // gap: 1rem;
+                }
+            }
+        }
+        .wewill{
+            width: 90%;
+            margin-left: 9ch;
+            p{
+                width: 70%;
+                font-size: 15px;
+            }
+        }
+    }
+    .topduty{
+        width: 100%;
+        flex-direction: column;
+        .towel{
+            width: 100%;
+            h1{
+                width: 90%;
+                font-size: 21px;
+            }
+            p{
+                width: 90%;
+                font-size: 18px;
+                margin-top: 2ch;
+            }
+        }
+        div{
+            width: 100%;
+            img{
+                width: 75%;
+            }
+        }
+    }
+    .section5{
+        width: 100%;
+        margin-top: 7ch;
+        div{
+            width: 45%;
+            margin-top: 6ch;
+            margin-left:4ch;
+            img{
+                margin-left: 7ch;
+            }
+            p{
+                width: 100%;
+            }
+        }
+    }
+    .talltop{
+        width: 100%;
+        height: 48ch;
+        .peaknic{
+            width: 65%;
+            h1{
+                width: 95%;
+                font-size: 21px;
+            }
+            p{
+                margin-top: 3ch;
+                width: 100%;
+            }
+        }
+        div{
+            width: 65%;
+            margin-top: 1ch;
+            img{
+                width: 100%;
+            // margin-left: 10px;
+
+
+            }
+        }
+    }
+    .radiusdivv{
+        width: 35%;
+        height: 58ch;
+        margin-left: 32ch;
+        margin-top: -58ch;
+    }
+}

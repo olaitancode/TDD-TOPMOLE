@@ -1,0 +1,222 @@
+body{
+    overflow-x: hidden;
+}
+.studsec{
+    background: url(../student5.jpg);
+    height: 45ch;
+    padding: 20px;
+    // margin-top: 10ch;
+    background-size: cover;
+    h1{
+        margin-top: 8ch;
+        margin-left: 5ch;
+        font-size: 40px;
+        color: $color-2;
+    }
+    div{
+        width: 40ch;
+        height: 1px;
+        background: $color-2;
+        margin-left: 18ch;
+        margin-top: 5ch;
+    }
+}
+.studyy{
+    width: 70%;
+    margin-left: 60px;
+    margin-top: 5ch;
+    h1{
+        font-size: 40px;
+        color: $color-1;
+    }
+}
+.formdivv{
+    background: $color-1;
+    height: 20ch;
+    margin-top: 10ch;
+}
+form{
+    background: $color-2;
+    width: 45%;
+    height: 220ch;
+    box-shadow: 0 0 15px $color-1;
+    margin-top: -10ch;
+    margin-left: 35ch;
+    padding: 5ch;
+    h1{
+        text-align: center;
+        // margin-left: 15ch;
+    }
+    .hdivvv{
+        background: $color-1;
+        width: 32ch;
+        margin-left: 14ch; 
+        h3{
+            color: $color-2;
+            margin-top: 2ch;
+            text-align: center;
+        }
+    }
+    form p{
+        color: $color-1;
+        font-weight: bold;
+        // background: $color-5;
+        // width: 20ch;
+        margin-top: 2ch;
+    }
+    .toplab{
+        display: block;
+    }
+    .topinp{
+        @include input();
+    }
+    .status{
+        @include input();
+    }
+    select{
+        width: 20ch;
+        outline: none;
+        margin-top: 3ch;
+    }
+    .divvlab{
+        display: flex;
+        margin-top: 20px;
+        div{
+            margin-top: 3px;
+        }
+        .ddd{
+            margin-top: -20px;
+            margin-left: 5px;
+        }
+    }
+    .dateinp{
+        width: 20ch;
+        outline: none;
+        margin-top: 3ch;
+    }
+    .conf{
+        font-size: 13px;
+        color: $color-1;
+    }
+    #confirm{
+        margin-left: 10ch;
+        margin-top: 2ch;
+    }
+    a button{
+        color: $color-2;
+        background: $color-5;
+        height: 4ch;
+        width: 12ch;
+        display: block;
+        border: none;
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: 5ch;
+        margin-left: 20ch;
+        cursor: pointer;
+        &:hover{
+            background: $color-1;
+            color: $color-2;
+            cursor: pointer;
+        }
+    }
+
+}
+@media screen and(max-width:768px){
+    .studsec{
+        width: 100%;
+        // height: 40ch;
+        h1{
+            font-size: 40px;
+            margin-top: 9ch;
+            margin-left: 10px;
+        }
+        div{
+            width: 43ch;
+            margin-left: 45px;
+        }
+    }
+    .studyy{
+        width: 100%;
+        h1{
+            font-size: 40px;
+        }
+        p{
+            width: 85%;
+            line-height: 3ch;
+        }
+    }
+    .formdivv{
+        width: 100%;
+    }
+    form{
+        width: 75%;
+        margin-left: 51px;
+    }
+}
+
+@media screen and(max-width:414px){
+    .studsec{
+        width: 100%;
+        h1{
+            width: 30ch;
+            font-size: 30px;
+            margin-top: 12ch;
+        }
+        div{
+            width: 30ch;
+        }
+    }
+    .studyy{
+        width: 100%;
+        h1{
+            font-size: 27px;
+        }
+    }
+    .formdivv{
+        width: 100%;
+    }
+    form{
+        width: 72%;
+        margin-left: 15px;
+        h1{
+            font-size: 20px;
+        }
+        .hdivvv{
+            margin-left: 10px;
+        }
+        .topinp{
+            width: 95%;
+        }
+        .dateinp{
+            // display: block;
+            width: 10ch;
+        }
+        .datlab{
+            display: block;
+        }
+        .divvlab{
+            display: flex;
+            margin-top: 20px;
+            div{
+                margin-top: 3px;
+            }
+            .ddd{
+                margin-top: -20px;
+                margin-left: 10px;
+            }
+        }
+        .bracket{
+            font-size: 12px;
+            width: 100%;
+            // text-align: center;
+            margin-left: 10px;
+        }
+        #confirm{
+            margin-left: -5px;
+        }
+        a button{
+            margin-left: 70px;
+        }
+    }
+}

@@ -1,0 +1,332 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+    width: 100%;
+}
+.firstsec{
+    background:url(../Travel3.jpg);
+    text-align: center;
+   min-height:100vh;
+    background-size: cover;
+    padding: 1px;
+}
+h2{
+    font-size: 40px;
+    color: $color-2;
+    font-weight: bold;
+    margin-top: 7ch;
+    margin-left: 30ch;
+}
+.troww{
+    background: $color-1;
+   min-height: 10ch;
+    margin-top: 20ch;
+    display: flex;
+    margin-left: -20ch;
+    div{
+        width: 70%;
+    }
+    .dash{
+        // margin-left: -40ch;
+        margin-top: 2ch;
+    }
+}
+.slott{
+    width: 20%;
+    margin-right: 2%;
+    img{
+        float: right;
+    }
+}
+.troww .ofp{
+    color: $color-2;
+    font-size: 20px;
+    font-weight: bold;
+    width: 80%;
+    text-align: justify;
+    // margin-left: -30ch;
+    // align-items: center;
+}
+.fsfss{
+    margin-top: 50px;
+    margin-left: 50px;
+    width: 90%;
+}
+.fsfss h3{
+    font-size: 30px;
+    color: $color-1;
+}
+.fsfss p{
+    font-size: 17px;
+    line-height: 30px;
+    margin-top: 10px;
+}
+.marqqimg{
+    position: sticky;
+    top: 14%;
+    margin-top: 50px;
+    z-index: 1;
+}
+.marqqimg2{
+    position: sticky;
+    top: 14%;
+    z-index: 1;
+}
+.keydivv{
+    width: 100%;
+    display: flex;
+    position: relative;
+}
+.keyimag{
+    width: 50%;
+    // margin-top: 52px;
+    position: relative;
+    // margin-left: 20px;
+    margin: auto;
+    img{
+        width: 70%;
+    }
+}
+.ph4divv{
+    background: $color-1;
+    width: 40%;
+    border-radius: 2ch;
+    padding: 3px;
+    height: 45ch;
+    position: relative;
+    margin: auto;
+}
+.keydivv h4{
+    font-size: 42px;
+    color: $color-2;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+.ph4divv p{
+    font-size: 15px;
+    margin-top: 30px;
+    color: $color-2;
+    margin-left: 45px;
+}
+.ph4divv button{
+    background: $color-5;
+    margin-top: 50px;
+    margin-left: 20ch;
+    // border-radius: 2ch;
+    width: 15ch;
+    height: 5ch;
+    border: none;
+    color: $color-1;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.moveimag{
+    width: 100%;
+    height: 60ch;
+}
+
+.worldim{
+    margin-left: 55ch;
+    margin-top: 5ch;
+}
+.says{
+    width: 90%;
+    h1{
+        text-align: center;
+        color: $color-1;
+        margin-top: 5ch;
+    }
+    p{
+        text-align: center;
+        line-height: 30px;
+        margin-left: 20px;
+    }
+}
+
+@media screen and(max-width:768px){
+   .firstsec{
+        width: 100%;
+        h2{
+            font-size: 32px;
+            width: 100%;
+            margin-left: -60px;
+            color: $color-1;
+        }
+        .troww{
+            // width: 100%;
+            margin-top: 22ch;
+            // margin-left: 5ch;
+            // justify-content: center;
+            .slott{
+
+                width:10%;
+                margin-left: 30ch;
+                // margin-top: 10px;
+                img{
+                    width: 60px;
+                    // margin-top: 10px;
+                    margin-left:10px;
+                    margin-top: 20px;
+                }
+            }
+            div{
+                width: 90%;
+                margin-left: -60px;
+                // margin-top:-50px;
+                // justify-content: center;
+                p{
+                    margin-left: 65px;
+                    width: 80%;
+                    margin-top: -2px;
+                }
+                .dash{
+                    width: 80%;
+                    margin-top: 2ch;
+                }
+            }
+        }
+   }
+   .fsfss{
+        width: 100%;
+        h3{
+            width: 70%;
+        }
+        p{
+            width: 70%;
+        }
+    
+   }
+   .keydivv{
+        flex-direction: column;
+        width: 100%;
+        .keyimag{
+            margin-left: 20ch;
+            width: 40%;
+            img{
+                width: 100%;
+            }
+        }
+        .ph4divv{
+            margin-left: 15ch;
+            width: 60%;
+            height: 40ch;
+            h4{
+                width: 90%;
+                font-size: 35px;
+            }
+            p{
+                width: 90%;
+                line-height: 3ch;
+            }
+            button{
+                margin-left: 15ch;
+            }
+        }
+   }
+   .says{
+        h1{
+            font-size: 30px;
+        }
+   }
+   .worldim{
+        margin-left: 25ch;
+   }
+   .moveimag{
+        height: 45ch;
+        margin-top: 4ch;
+   }
+}
+
+
+@media screen and(max-width:414px){
+    .firstsec{
+        width: 100%;
+        height: 60ch;
+        h2{
+            width: 90%;
+            font-size: 22px;
+            color: $color-1;
+            margin-top: 180px;
+            margin-left: -30px;
+        }
+    }
+    .troww{
+        .slott{
+            width: 20%;
+            margin-left: 10px;
+            img{
+                width: 40%;
+                // margin-left: 10px;
+            }
+        }
+        .ofp{
+            width: 80%;
+            // margin-left: -30px;
+
+            p{
+                font-size: 15px;
+                margin-left: 10px;
+                width: 40%;
+                margin-top: 2ch;
+            }
+            .dash{
+                margin-top: 50px;
+            }
+        }
+    }
+    .fsfss{
+        width: 100%;
+        h3{
+            font-size: 20px;
+            
+        }
+        p{
+            font-size: 15px;
+        }
+    }
+    .keydivv{
+        flex-direction: column;
+        width: 100%;
+        .ph4divv{
+            width: 75%;
+            height: 45ch;
+            margin-left: 3ch;
+            padding: 3ch;
+            // display: none;
+    
+            h4{
+                font-size: 25px;
+                margin-left: 10px;
+                // text-align: center;
+                color: $color-5;
+                width: 100%;
+            }
+            p{
+                // width: 100%;
+                font-size: 14px;
+                margin-left: 5px;
+            }
+            button{
+                margin-left: 60px;
+            }
+        }
+        .keyimag{
+            width: 100%;
+            margin-left:5ch;
+           img{
+            width: 90%;
+           }
+        }
+    }
+  
+   
+    .worldim{
+        margin-left: 90px;
+    }
+    .moveimag{
+        height: 29ch;
+        margin-top: 7ch;
+    }
+}
+
